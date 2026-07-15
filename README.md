@@ -112,17 +112,5 @@ recordings remain on the machine unless you upload or share them separately.
 Keep `.env`, model caches, generated recordings, and private audio out of source
 control.
 
-## Suggested `.gitignore`
 
-```gitignore
-.env
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-models/
-microphone.wav
-```
 
-Add private or large sample audio patterns as appropriate before publishing the
-repository.
